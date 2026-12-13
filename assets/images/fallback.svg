@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Kaziranga grassland illustration (photograph unavailable)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9e3cf"/>
+      <stop offset="0.55" stop-color="#f3e7c4"/>
+      <stop offset="1" stop-color="#d9c99a"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d7f4f"/>
+      <stop offset="1" stop-color="#2f4f33"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9db7a6"/>
+      <stop offset="1" stop-color="#4f6f5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1180" cy="430" r="150" fill="#c9a45c" opacity="0.55"/>
+  <path d="M0 560 Q200 500 420 540 T860 530 T1300 520 T1600 540 V1000 H0 Z" fill="#7d9a6a" opacity="0.6"/>
+  <rect x="0" y="640" width="1600" height="120" fill="url(#water)" opacity="0.7"/>
+  <path d="M0 720 Q400 680 800 720 T1600 716 V1000 H0 Z" fill="url(#grass)"/>
+  <g fill="#2f4f33" opacity="0.85">
+    <path d="M120 900 q10 -120 0 -200 q-6 110 -20 200z"/>
+    <path d="M190 930 q14 -140 4 -230 q-10 120 -26 230z"/>
+    <path d="M1380 920 q-10 -130 6 -230 q4 120 -16 230z"/>
+    <path d="M1460 940 q-8 -110 8 -200 q2 110 -18 200z"/>
+  </g>
+  <path d="M0 860 Q500 800 1000 850 T1600 840 V1000 H0 Z" fill="#26412a"/>
+</svg>

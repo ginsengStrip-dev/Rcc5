@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বোধিদ্ৰুম (Bodhidrum)</title>
+  <meta name="description" content="বোধিদ্ৰুম (Bodhidrum): a digital wall magazine by RCC-5 Boys' Hall, V. Venkata Rao Research Scholars' Hostel, Gauhati University, on Kaziranga's wildlife, nature, culture and creative life.">
+  <meta name="theme-color" content="#1e4d3a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600&family=Noto+Serif+Bengali:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="has-sidebar">
+
+  <!-- Cinematic opening: shown once per browser session, hidden without JavaScript -->
+  <div class="intro" id="intro" role="region" aria-label="Opening: বোধিদ্ৰুম, RCC-5 Boys' Hall, Gauhati University, Assam">
+    <p class="intro-line">RCC-5 Boys' Hall presents</p>
+    <p class="intro-title" aria-hidden="true">বোধিদ্ৰুম</p>
+    <span class="intro-rule" aria-hidden="true"></span>
+    <p class="intro-place" aria-hidden="true">Gauhati University &middot; Assam</p>
+    <button type="button" class="intro-skip">Skip intro</button>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header sidebar-nav">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="বোধিদ্ৰুম, home">
+        <span class="brand-bn">বোধিদ্ৰুম</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span></span>Menu
+      </button>
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="#top" data-section="top" aria-current="page">Home</a></li>
+        <li><a href="#articles" data-section="articles">Articles</a></li>
+        <li><a href="#gallery" data-section="gallery">Gallery</a></li>
+        <li><a href="#about" data-section="about">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/images/hero-kaziranga.jpg" alt="A greater one-horned rhinoceros standing in tall grass at dawn in Kaziranga National Park" fetchpriority="high">
+      </div>
+      <div class="wrap hero-content">
+        <h1 id="hero-title">
+          <span class="hero-title-bn">বোধিদ্ৰুম</span>
+          Where the grassland remembers its wild
+        </h1>
+        <p class="hero-lede">From RCC-5 Boys' Hall, Gauhati University.</p>
+      </div>
+      <p class="hero-caption">Greater one-horned rhinoceros, Kaziranga National Park, Assam.</p>
+    </section>
+
+    <!-- Articles: featured story and latest -->
+    <section class="section" id="articles" aria-labelledby="articles-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="articles-heading">Articles</h2>
+        </div>
+        <div id="featured-slot" style="margin-bottom:clamp(3.5rem,7vw,5.5rem)">
+          <noscript>
+            <p><a href="article.html?id=jungle-and-its-sorrow">Jungle and its sorrow</a></p>
+          </noscript>
+        </div>
+        <div id="other-articles"></div>
+      </div>
+    </section>
+
+    <!-- Gallery preview -->
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="gallery-heading">From the lens</h2>
+        </div>
+        <div class="gallery-preview" id="gallery-slot">
+          <noscript><p><a href="gallery.html">View the photography gallery</a></p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="kicker">About the magazine</p>
+          <h2 id="about-heading">Written, photographed and edited on campus.</h2>
+          <p>বোধিদ্ৰুম is the digital wall magazine of RCC-5 Boys' Hall. Each issue is compiled by residents of the V. Venkata Rao Research Scholars' Hostel and presented as a wall of stories, photographs and reflections.</p>
+          <p>The magazine serves as a meeting point for research and creative work. It welcomes writing on Kaziranga and Assam's natural and cultural heritage, and it treats both science and literature as ways of looking closely at the world.</p>
+        </div>
+        <dl class="about-facts reveal">
+          <div>
+            <dt class="label">Presented by</dt>
+            <dd class="value" style="margin:0">RCC-5 Boys' Hall, V. Venkata Rao Research Scholars' Hostel</dd>
+          </div>
+          <div>
+            <dt class="label">University</dt>
+            <dd class="value" style="margin:0">Gauhati University</dd>
+          </div>
+          <div>
+            <dt class="label">Location</dt>
+            <dd class="value" style="margin:0">Guwahati, Assam, India</dd>
+          </div>
+          <div>
+            <dt class="label">Theme</dt>
+            <dd class="value" style="margin:0">Kaziranga National Park: wildlife, biodiversity, environment, culture and heritage</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="bn">বোধিদ্ৰুম</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="articles.html">All articles</a></li>
+            <li><a href="gallery.html">Photography gallery</a></li>
+            <li><a href="index.html#about">About the magazine</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Presented by</h3>
+          <ul>
+            <li>RCC-5 Boys' Hall</li>
+            <li>V. Venkata Rao Research Scholars' Hostel</li>
+            <li>Gauhati University</li>
+            <li>Guwahati, Assam, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>&copy; <span id="year">2026</span> RCC-5 Boys' Hall, Gauhati University. All rights reserved.</span>
+        <span>Kaziranga National Park &middot; Assam</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
