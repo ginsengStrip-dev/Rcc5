@@ -878,3 +878,6 @@ body.has-sidebar main, body.has-sidebar footer { margin-left: 200px; }
 /* Justified article text; Assamese phrases in italics */
 .article-body p, .tc-panel p { text-align: justify; hyphens: auto; }
 .article-body em, .tc-panel em { font-style: italic; }
+
+/* About section text: justified */
+.about p { text-align: justify; hyphens: auto; }
