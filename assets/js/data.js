@@ -167,7 +167,7 @@ window.BODHIDRUM = {
   ],
 
   gallery: [
-    { src: "gallery/x1.jpeg", group: "conservation", alt: "Residents of the hostel assembling the বোধিদ্ৰুম wall magazine on a painted board in a room", caption: "Hostel residents assembling the বোধিদ্ৰুম wall magazine on campus." },
+    { src: "gallery/x1-web.jpg", group: "conservation", alt: "Residents of the hostel assembling the বোধিদ্ৰুম wall magazine on a painted board in a room", caption: "Hostel residents assembling the বোধিদ্ৰুম wall magazine on campus." },
     { src: "assets/images/hero-kaziranga.jpg",     group: "rhinoceros",  alt: "Greater one-horned rhinoceros at dawn in Kaziranga", caption: "Greater one-horned rhinoceros at first light." },
     { src: "assets/images/rhino-grassland.jpg",    group: "rhinoceros",  alt: "Rhinoceros feeding in a wet grassland clearing", caption: "A rhinoceros grazing on fresh grass after the burn." },
     { src: "assets/images/elephants-herd.jpg",     group: "elephants",   alt: "Herd of Asian elephants crossing green grassland", caption: "An Asian elephant herd on the move in the early monsoon." },

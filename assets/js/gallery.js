@@ -28,7 +28,8 @@
         '<figure class="gallery-item-wrap" style="margin:0 0 1.25rem; break-inside:avoid">' +
           '<div class="gallery-item">' +
             '<div class="frame" style="position:relative">' +
-              '<img src="' + BD.esc(p.src) + '" alt="' + BD.esc(p.alt) + '" loading="lazy">' +
+              '<img src="' + BD.esc(p.src) + '" alt="' + BD.esc(p.alt) + '"' +
+              (i < 4 ? ' loading="eager" fetchpriority="high"' : ' loading="lazy" decoding="async"') + '>' +
             '</div>' +
           '</div>' +
           '<figcaption>' + BD.esc(p.caption) + '</figcaption>' +
