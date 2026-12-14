@@ -71,7 +71,7 @@
           '<h2>' + BD.esc(featured.title) + '</h2>' +
           (featured.subtitle ? '<p class="card-sub">' + BD.esc(featured.subtitle) + '</p>' : '') +
           '<p class="excerpt">' + BD.esc(featured.excerpt) + '</p>' +
-          '<p class="meta">' + BD.esc(featured.author) + '</p>' +
+          '<p class="meta">' + BD.authorLine(featured.author) + '</p>' +
         '</div>' +
       '</article>';
   }
@@ -97,7 +97,7 @@
         list.map(function (a) {
           return '<article class="text-card reveal">' +
             '<h3>' + BD.esc(a.title) + '</h3>' +
-            '<p class="tc-meta">' + BD.esc(a.author) + '</p>' +
+            '<p class="tc-meta">' + BD.authorLine(a.author) + '</p>' +
             '<div class="tc-panel">' + bodyHtml(a) + '</div>' +
           '</article>';
         }).join("") +

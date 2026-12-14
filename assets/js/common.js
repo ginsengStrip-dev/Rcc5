@@ -4,14 +4,16 @@
   "use strict";
 
   var FALLBACK = "assets/images/fallback.svg";
+  var AVATAR_DEFAULT = "assets/images/avatar-default.svg";
 
   /* ---- Image fallbacks: any image that fails to load is replaced ---- */
   document.addEventListener("error", function (event) {
     var img = event.target;
     if (!img || img.tagName !== "IMG") return;
     if (img.getAttribute("data-fallback-applied") === "1") return;
-    if (img.getAttribute("src") === FALLBACK) return;
+    if (img.getAttribute("src") === FALLBACK || img.getAttribute("src") === AVATAR_DEFAULT) return;
     img.setAttribute("data-fallback-applied", "1");
+    if (img.hasAttribute("data-avatar")) { img.src = AVATAR_DEFAULT; return; }
     img.classList.add("is-fallback");
     img.src = FALLBACK;
   }, true);
@@ -113,7 +115,7 @@
           '<p class="kicker">' + esc(categoryName(article.category)) + '</p>' +
           '<h3>' + esc(article.title) + '</h3>' +
           (article.subtitle ? '<p class="card-sub">' + esc(article.subtitle) + '</p>' : '') +
-          '<p class="meta">' + esc(article.author) + '</p>' +
+          '<p class="meta">' + authorLine(article.author) + '</p>' +
         '</div>' +
       '</article>'
     );
@@ -126,7 +128,25 @@
     });
   }
 
+  /* Author avatar: small circle image, or the default avatar when no photo matches. */
+  function authorAvatar(name) {
+    var cfg = (window.BODHIDRUM && window.BODHIDRUM.authorPhotos) || {};
+    var src = null;
+    if (cfg.byName && cfg.byName[name]) src = cfg.byName[name];
+    else {
+      var m = String(name || "").match(/[A-Za-z]/);
+      if (m && cfg.byLetter) src = cfg.byLetter[m[0].toUpperCase()] || null;
+    }
+    if (!src) return '<img class="author-avatar" src="' + AVATAR_DEFAULT + '" alt="" width="28" height="28">';
+    return '<img class="author-avatar" src="' + esc(src) + '" alt="" width="28" height="28" data-avatar="1">';
+  }
+
+  function authorLine(name) {
+    return '<span class="author-line">' + authorAvatar(name) + '<span class="author-name">' + esc(name) + '</span></span>';
+  }
+
   window.BD = {
+    authorLine: authorLine,
     esc: esc,
     emBn: emBn,
     formatDate: formatDate,

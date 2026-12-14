@@ -33,6 +33,11 @@
  * Until a file exists, the site shows assets/images/fallback.svg instead.
  */
 window.BODHIDRUM = {
+  // Author photos (pic/ folder), matched by the first letter of the author name.
+  // Diganta Das: add  D: "pic/d1.jpg"  to byLetter once his photo is provided.
+  authorPhotos: {
+    byLetter: { S: "pic/s1.jpg", M: "pic/m1.jpg", P: "pic/p1.jpg", N: "pic/N1.jpg", K: "pic/k1.jpg" }
+  },
   site: {
     nameBn: "বোধিদ্ৰুম",
     name: "Bodhidrum",
@@ -94,15 +99,14 @@ window.BODHIDRUM = {
         { type: "p", text: "The experience of Bannerghatta National Park in Karnataka offers an important lesson. In 2016, a proposed 268 sq km Eco-Sensitive Zone was reduced by approximately 100 sq km. A Supreme Court-appointed expert committee later looked into the matter and identified important elephant corridors that had been excluded from the protected area, raising concerns about human-elephant conflict, illegal mining and unregulated construction." },
         { type: "p", text: "The question is not whether Assam needs development, but whether it can achieve progress without compromising ecological security. Scientific assessments, environmental impact studies and community participation must guide such decisions." },
         { type: "quote", text: "Wildlife cannot raise its voice to defend its habitat; that responsibility rests with us." },
-        { type: "p", text: "Forests are not empty spaces waiting to be developed. They are living ecosystems essential to our survival. Protecting Kaziranga is not merely about preserving Assam's pride; it is about safeguarding our shared ecological future." },
-        { type: "p", text: "- Diganta Das." }
+        { type: "p", text: "Forests are not empty spaces waiting to be developed. They are living ecosystems essential to our survival. Protecting Kaziranga is not merely about preserving Assam's pride; it is about safeguarding our shared ecological future." }
       ]
     },
     {
       id: "kaziranga-another-world-of-silence",
       title: "কাজিৰঙা, নৈঃশব্দ্যৰ আন এখন পৃথিৱী",
       subtitle: "",
-      author: "মনোৰঞ্জন দত্ত",
+      author: "Manoranjan Dutta",
       date: "2026-10-01",
       category: "literature",
       featured: false,
@@ -122,7 +126,7 @@ window.BODHIDRUM = {
       id: "limerick",
       title: "লিমাৰিক",
       subtitle: "",
-      author: "পৰাগ জ্যোতি কলিতা",
+      author: "Parag Jyoti Kalita",
       date: "2026-09-15",
       category: "literature",
       featured: false,

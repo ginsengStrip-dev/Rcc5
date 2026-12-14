@@ -69,7 +69,7 @@
           '<a href="articles.html?category=' + encodeURIComponent(a.category) + '">' + BD.esc(BD.categoryName(a.category)) + '</a>' +
         '</nav>' +
         '<p class="kicker">' + BD.esc(BD.categoryName(a.category)) + '</p>' +
-        '<div class="title-row"><h1 class="article-title">' + BD.esc(a.title) + '</h1><p class="title-author">' + BD.esc(a.author) + '</p></div>' +
+        '<div class="title-row"><h1 class="article-title">' + BD.esc(a.title) + '</h1><p class="title-author">' + BD.authorLine(a.author) + '</p></div>' +
         (a.subtitle ? '<p class="article-dek">' + BD.esc(a.subtitle) + '</p>' : '') +
         '<div class="byline">' +
           '<span>Published by <strong>RCC-5 Boys&#39; Hall</strong></span>' +
