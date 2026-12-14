@@ -945,3 +945,52 @@ html.js .intro .intro-line:not(.intro-line-2) { animation: introRise .9s var(--e
 .editorial-list dt { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--forest); padding-top: .25rem; }
 .editorial-list dd { margin: 0; font-family: var(--font-display); font-size: 1.15rem; line-height: 1.4; }
 @media (max-width: 620px) { .editorial-list > div { grid-template-columns: 1fr; gap: .2rem; } }
+
+/* Gallery: two wide columns on desktop; every photo shown whole, never cropped */
+@media (min-width: 1041px) {
+  .gallery-grid { columns: 2; }
+}
+.gallery-item .frame { aspect-ratio: 4 / 3; }
+.gallery-item img { height: 100%; object-fit: contain; }
+
+/* From the lens (homepage): every gallery photo shown whole */
+.gallery-preview > div { background: var(--paper-deep); }
+.gallery-preview img { object-fit: contain; }
+
+/* ---------- Hero: message appears, fades, then the centred বোধিদ্ৰুম title remains ---------- */
+.hero-stage {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; align-items: center; justify-content: center;
+  padding: 2rem; text-align: center;
+}
+.hero-msg {
+  position: absolute; margin: 0; max-width: 16ch;
+  font-family: var(--font-display); font-size: clamp(2rem, 5.5vw, 4rem); line-height: 1.15;
+  color: #fff; text-shadow: 0 2px 24px rgba(0, 0, 0, .6);
+  opacity: 0; animation: heroMsg 5s var(--ease) .4s forwards;
+}
+.hero-brand { margin: 0; opacity: 0; animation: heroBrand 1.2s var(--ease) 5.6s forwards; }
+.hero-brand .hero-title-bn {
+  font-size: clamp(3.2rem, 11vw, 8rem); line-height: 1.1; color: var(--gold-soft);
+  text-shadow: 0 2px 28px rgba(0, 0, 0, .55);
+}
+@keyframes heroMsg {
+  0% { opacity: 0; transform: translateY(18px); filter: blur(4px); }
+  15% { opacity: 1; transform: none; filter: none; }
+  75% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-12px); }
+}
+@keyframes heroBrand { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-msg { animation: none; opacity: 0; }
+  .hero-brand { animation: none; opacity: 1; }
+}
+
+/* Hero: blurred copy of the photo fills the background; the sharp photo sits on top */
+.hero-media > img:not(.hero-bg) { position: absolute; inset: 0; z-index: 1; }
+.hero-media .hero-bg {
+  position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px);
+  object-fit: cover; z-index: 0;
+  filter: blur(26px) saturate(1.1) brightness(.8);
+  transform: none; animation: none;
+}

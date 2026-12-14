@@ -125,7 +125,7 @@
   function renderGalleryPreview() {
     var el = document.getElementById("gallery-slot");
     if (!el) return;
-    el.innerHTML = DATA.gallery.slice(0, 6).map(function (p, i) {
+    el.innerHTML = DATA.gallery.map(function (p, i) {
       return (
         '<div class="reveal">' +
           '<img src="' + BD.esc(p.src) + '" alt="' + BD.esc(p.alt) + '" loading="lazy">' +

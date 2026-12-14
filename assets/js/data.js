@@ -123,6 +123,25 @@ window.BODHIDRUM = {
       ]
     },
     {
+      id: "times-of-kohora",
+      title: "Times of Kohora",
+      subtitle: "",
+      author: "Aronjoy Das",
+      date: "2026-12-12",
+      category: "literature",
+      featured: false,
+      excerpt: "Times of Kohora have changed. The convoy of jeeps has replaced the usual passage users.",
+      cover: {
+        src: "assets/images/fallback.svg",
+        alt: "Placeholder cover for Times of Kohora",
+        caption: "Times of Kohora."
+      },
+      body: [
+        { type: "p", text: "Times of Kohora have changed\nThe convoy of jeeps has replaced\nthe usual passage users\nWhat did that buffalo rampage\nConveyed in Jalukbari\nPeace and harmony\nA gift for many\nAn everlasting curse for its survivors" },
+        { type: "p", text: "Times of Kohora have changed." }
+      ]
+    },
+    {
       id: "limerick",
       title: "লিমাৰিক",
       subtitle: "",
@@ -168,16 +187,15 @@ window.BODHIDRUM = {
 
   gallery: [
     { src: "gallery/x1-web.jpg", group: "conservation", alt: "Residents of the hostel assembling the বোধিদ্ৰুম wall magazine on a painted board in a room", caption: "Hostel residents assembling the বোধিদ্ৰুম wall magazine on campus." },
-    { src: "assets/images/hero-kaziranga.jpg",     group: "rhinoceros",  alt: "Greater one-horned rhinoceros at dawn in Kaziranga", caption: "Greater one-horned rhinoceros at first light." },
-    { src: "assets/images/rhino-grassland.jpg",    group: "rhinoceros",  alt: "Rhinoceros feeding in a wet grassland clearing", caption: "A rhinoceros grazing on fresh grass after the burn." },
-    { src: "assets/images/elephants-herd.jpg",     group: "elephants",   alt: "Herd of Asian elephants crossing green grassland", caption: "An Asian elephant herd on the move in the early monsoon." },
-    { src: "assets/images/birds-wetland.jpg",      group: "birds",       alt: "Waterbirds resting on a shallow wetland", caption: "Waterbirds gathering on a shallow beel after the floods." },
-    { src: "assets/images/grassland-sunrise.jpg",  group: "grasslands",  alt: "Sunrise over a wide grassland with mist", caption: "Sunrise over the grasslands, with mist rising from the low ground." },
-    { src: "assets/images/brahmaputra-floodplain.jpg", group: "landscapes", alt: "Floodplain reflecting the evening sky", caption: "The floodplain at dusk, after the monsoon waters begin to fall." },
-    { src: "assets/images/conservation-patrol.jpg", group: "conservation", alt: "Forest staff on a patrol along a grassland track", caption: "Forest staff on a patrol along the park's grassland tracks." },
-    { src: "assets/images/bihu-culture.jpg",       group: "culture",     alt: "Dancers in traditional Assamese attire", caption: "Bihu dancers celebrating the new agricultural year." },
-    { src: "assets/images/survey-team.jpg",        group: "conservation", alt: "Field researchers recording observations on a grassland track", caption: "Field teams recording observations for population surveys." },
-    { src: "assets/images/campus-conservation.jpg", group: "conservation", alt: "Students planting saplings on a campus lawn", caption: "Students planting native saplings on campus." }
+    { src: "gallery/w1.jpg",     group: "rhinoceros",  alt: "A scholar painting the blue backdrop of the বোধিদ্ৰুম wall magazine.", caption: "A scholar painting the blue backdrop of the বোধিদ্ৰুম wall magazine." },
+    { src: "gallery/w2.jpg",    group: "rhinoceros",  alt: "Scholars gathered around the wall magazine board in the hostel room.", caption: "Scholars gathered around the wall magazine board in the hostel room." },
+    { src: "gallery/w3.jpg",     group: "elephants",   alt: "Scholars discussing the layout beside the painted wall magazine board.", caption: "Scholars discussing the layout beside the painted wall magazine board." },
+    { src: "gallery/w4.jpg",      group: "birds",       alt: "A scholar writing text onto the wall magazine board.", caption: "A scholar writing text onto the wall magazine board." },
+    { src: "gallery/x2.jpg", group: "culture", alt: "A Bihu dancer and a watchtower painted on the wall magazine board", caption: "Bihu dancer and watchtower on the wall magazine." },
+    { src: "gallery/x3.jpg", group: "conservation", alt: "The বোধিদ্ৰুম wall magazine board with a painted rhinoceros and the Kaziranga feature", caption: "The wall magazine board, with a rhinoceros and the Kaziranga feature." },
+    { src: "gallery/x4.jpg", group: "culture", alt: "The বোধিদ্ৰুম heading and the Kaziranga title painted on the wall board", caption: "The বোধিদ্ৰুম heading and the Kaziranga title." },
+    { src: "gallery/x5.jpg", group: "culture", alt: "A purple card listing the editorial board names beside the wall magazine", caption: "The editorial board, written on a card beside the wall." },
+    { src: "gallery/x6.jpg", group: "conservation", alt: "A mirror framed in the words Future of Kaziranga depends on you", caption: "Future of Kaziranga depends on you." },
   ],
 
   galleryGroups: [
