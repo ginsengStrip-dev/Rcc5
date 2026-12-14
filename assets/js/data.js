@@ -36,7 +36,7 @@ window.BODHIDRUM = {
   // Author photos (pic/ folder), matched by the first letter of the author name.
   // Diganta Das: add  D: "pic/d1.jpg"  to byLetter once his photo is provided.
   authorPhotos: {
-    byLetter: { S: "pic/s1.jpg", M: "pic/m1.jpg", P: "pic/p1.jpg", N: "pic/N1.jpg", K: "pic/k1.jpg" }
+    byLetter: { S: "pic/s1.jpg", M: "pic/m1.jpg", P: "pic/p1.jpg", N: "pic/N1.jpg", K: "pic/k1.jpg", D: "pic/d1.jpeg" }
   },
   site: {
     nameBn: "বোধিদ্ৰুম",
@@ -167,6 +167,7 @@ window.BODHIDRUM = {
   ],
 
   gallery: [
+    { src: "gallery/x1.jpeg", group: "conservation", alt: "Residents of the hostel assembling the বোধিদ্ৰুম wall magazine on a painted board in a room", caption: "Hostel residents assembling the বোধিদ্ৰুম wall magazine on campus." },
     { src: "assets/images/hero-kaziranga.jpg",     group: "rhinoceros",  alt: "Greater one-horned rhinoceros at dawn in Kaziranga", caption: "Greater one-horned rhinoceros at first light." },
     { src: "assets/images/rhino-grassland.jpg",    group: "rhinoceros",  alt: "Rhinoceros feeding in a wet grassland clearing", caption: "A rhinoceros grazing on fresh grass after the burn." },
     { src: "assets/images/elephants-herd.jpg",     group: "elephants",   alt: "Herd of Asian elephants crossing green grassland", caption: "An Asian elephant herd on the move in the early monsoon." },
